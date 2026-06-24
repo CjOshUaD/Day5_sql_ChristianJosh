@@ -1,0 +1,21 @@
+JOURNAL # 5
+
+Christian Joshua Dadia
+16. I am feeling a lot more confident with WHERE clauses now, 
+though getting the exact wildcard syntax right in LIKE filter definitely tripped me up a few a times.
+
+
+17.Out of all the syntax tools, the IN is more useful because 
+it keeps the code clean and saves from typing a million repetitive OR statement.
+
+
+18. Working with a partner during the pair activity was great because they showed me a much 
+cleaner way to indent multi-line quires, which made dubbing errors so much faster.
+
+
+19. SQL filtering feels a lot more powerful and precise than clicking through Excel checkboxes. 
+Even if Excel’s visual grid still feels a bit more natural to muscle memory right now.
+
+
+20. In a real job, I’d love to use SQL to track down exactly which product categories are driving the 
+highest customer return rates so we can figure out where the quality issues are happening.
